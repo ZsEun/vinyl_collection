@@ -1,0 +1,4 @@
+
+For new vinyl entries, use the collector’s uploads as identification references. Search online for a retailer or label product photo matching the packaging and vinyl color, and show the jacket and disc together on white. If an exact match cannot be verified, flag the uncertainty before substituting another edition.
+
+Featured sorts by a snapshot of total Spotify streams for the matching digital album (sum of track streams). Use artist monthly listeners when the album total is unavailable. Store one numeric metric on the album article. On December 3, 2026, matching album totals were sourced from Kworb artist album tables for Lady Gaga, Amy Winehouse, The Who (2022 remaster), Madonna, XG, JID and Tiana Major9. Hamilton used StreamClout’s full ten-track compilation total (Spotify album 1o5D8QJCTX5HAehKDiuPoz). TWICE used Streambinder’s November 29 monthly-listener snapshot for the Seoul live album.
